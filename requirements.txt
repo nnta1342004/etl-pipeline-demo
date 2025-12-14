@@ -1,0 +1,5 @@
+# Core data processing
+numpy
+pandas
+psycopg2-binary
+sqlalchemy
